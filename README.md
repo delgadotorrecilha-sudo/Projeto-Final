@@ -119,8 +119,6 @@ Não há sensores analógicos (temperatura, corrente etc.). O modelo TH10/TH16 d
 - **Limitações e pergunta aos autores:** [o grupo deve ler o artigo para registrar as limitações que os autores declaram]. Perguntas sugeridas: como foram tratados o isolamento elétrico e a segurança na comutação de 220 V? Há autenticação e criptografia nos comandos? Qual a latência medida entre o comando no smartphone e o acionamento do relé?
 - **Relação com o Sonoff:** o artigo descreve um protótipo acadêmico da mesma classe de produto, enquanto o BASICR2 é a versão comercial, com carcaça certificada, fonte integrada e nuvem do fabricante.
 
-> Nota: o resumo e a análise acima foram escritos a partir dos resumos (abstracts) publicados. A IEEE Xplore exige acesso institucional; recomenda-se ler os artigos completos pela VPN da USP e ajustar o texto, principalmente os trechos entre colchetes.
-
 ## 4. Referências
 
 [1] SONOFF, *BASIC R2 User Manual*. Disponível em: https://cdn.shopify.com/s/files/1/0252/6615/9704/files/BASIC-R2_User_Manual.pdf
