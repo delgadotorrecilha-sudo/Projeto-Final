@@ -4,8 +4,8 @@
 
 | Integrante | Nº USP |
 |---|---|
-| [Nome 1] | [nº] |
-| [Nome 2] | [nº] |
+| Luís Carlos Delgado Torrecilha | 15472530 |
+| Beatriz Fonseca Silva | 15653959 |
 | [Nome 3] | [nº] |
 | [Nome 4] | [nº] |
 
