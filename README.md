@@ -6,8 +6,8 @@
 |---|---|
 | Luís Carlos Delgado Torrecilha | 15472530 |
 | Beatriz Fonseca Silva | 15653959 |
-| [Nome 3] | [nº] |
-| [Nome 4] | [nº] |
+| Lucas Manoel Freitas da Silva | 15471884  |
+| Gabriel Suerdieck Nardelli | 15453960 |
 
 ---
 
