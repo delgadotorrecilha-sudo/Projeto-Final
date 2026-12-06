@@ -17,8 +17,9 @@ O **Sonoff BASICR2** (modelo comercial BASICR2/RFR2) é um interruptor inteligen
 
 Voltado ao mercado de consumo (*smart home* e IoT), o produto é amplamente empregado em automação residencial e predial — controlando iluminação, ventiladores, bombas e pequenos eletrodomésticos — e ganhou forte adoção na comunidade *maker* pela facilidade de gravação de firmwares abertos.
 
-*(Inserir aqui a foto externa do produto e a foto da placa de circuito impresso aberta)*
+![Placa](https://github.com/delgadotorrecilha-sudo/Projeto-Final/blob/main/Placa.jpg)
 
+![Modelo](https://github.com/delgadotorrecilha-sudo/Projeto-Final/blob/main/Modelo.jpg)
 ---
 
 ## 2. Características técnicas
